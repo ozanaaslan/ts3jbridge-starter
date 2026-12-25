@@ -893,7 +893,7 @@ No. With `everyone: true`, an ordinary message is enough. Your client has to be 
 
 ### Which systems are supported?
 
-It is tested on Windows with TeamSpeak 3.6.2. Linux is tried without a server so far, the version for macOS has not been tried yet. ts3jbridge is not made for the new TeamSpeak client (versions 5 and 6).
+It is tested on Windows with TeamSpeak 3.6.2. Linux is tried without a server so far, there is no version for macOS yet. ts3jbridge is not made for the new TeamSpeak client (versions 5 and 6).
 
 ### Where are the files?
 
