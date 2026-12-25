@@ -1042,6 +1042,44 @@ Sees an event before the client does. Runs on TeamSpeak's UI thread, so it must 
 
 - `void intercept(InterceptedEvent event)`
 
+## FilePicker
+
+`class com.github.ozanaaslan.ts3jbridge.api.ui.FilePicker`
+
+The file dialog of the system: Explorer on Windows, and on Linux the one of the desktop (GNOME, KDE, ...), also from inside a Flatpak. Every method waits for the user. On Swing's thread windows go on being drawn meanwhile.
+ List<Path> sounds = FilePicker.open(panel, "Add sounds", true, "Sounds", "mp3", "wav");
+
+- `static void use(Native way)`: For ts3jbridge itself.
+- `static List<Path> open(Component parent, String title, boolean many, String kind, String... endings)`: Asks for files to open.  parent: something in the window it belongs to; may be null  kind: what the files are, for example "Sounds"; without endings it does not matter  Returns empty if the user cancelled
+- `static List<Path> open(Component parent, String title, boolean many)`: Asks for files of any kind.
+- `static Path save(Component parent, String title, Path suggested)`: Asks where to save a file.  suggested: the folder with a name  Returns null if the user cancelled
+
+## FilePicker.Native
+
+`interface com.github.ozanaaslan.ts3jbridge.api.ui.FilePicker.Native`
+
+For ts3jbridge itself: the way to the dialog of the system.
+
+- `List<Path> show(Request request)`: Returns empty if the user cancelled, null if there is no such dialog here
+
+## FilePicker.Request
+
+`record com.github.ozanaaslan.ts3jbridge.api.ui.FilePicker.Request`
+
+What is asked for.
+ save: whether a name for a new file is asked for
+ many: whether several files may be chosen
+ start: the folder to begin in, for saving with the suggested name; may be null
+ kind: what the files are, for example "Sounds"
+ endings: without dots; empty for all files
+
+- `String title()`
+- `boolean save()`
+- `boolean many()`
+- `Path start()`
+- `String kind()`
+- `List<String> endings()`
+
 ## InterceptedEvent
 
 `class com.github.ozanaaslan.ts3jbridge.api.ui.InterceptedEvent`
