@@ -44,8 +44,8 @@ Then write `!roll 20` in a chat, or poke yourself. Without IntelliJ: `mvn packag
 
 ## Publish it, with updates
 
-1. Put the address of your updates into `module.json`. On GitHub this one always leads to the newest release:
-   `"updates": "https://github.com/<you>/<repository>/releases/latest/download/<id>.json"`
+1. Put your repository into `module.json`: `"updates": "<you>/<repository>"` for GitHub, or a whole address such as
+   `https://codeberg.org/<you>/<repository>`. It has to be public.
 2. For each version: raise `version` in `pom.xml` and run **5 Signed release**.
 3. Upload `target/<artifactId>.jar` and `target/<id>.json` as a release.
 

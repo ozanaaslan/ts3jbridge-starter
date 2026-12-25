@@ -161,13 +161,15 @@ Authors can sign a jar. The Module Manager remembers the key, warns when a signe
 
 **Check for updates** in the Module Manager asks the authors of your modules, not a central place. Nothing is asked without that click, and nothing is installed before you say yes. An update has to be signed with the key of the installed version, so it does not matter who runs the server it comes from. A friend can also just send you the file: the same check runs when you drop it onto the Module Manager.
 
-For your own module, name an address in `module.json`. It has to stay the same, for example the newest release on GitHub:
+For your own module, name its repository in `module.json`. Every module has its own entry, and `name/repository` means GitHub:
 
 ```
-"updates": "https://github.com/me/my-module/releases/latest/download/my-module.json"
+"updates": "me/my-modules"
 ```
 
-Then sign each version and upload the two files it names. The tool lies in the folder `tools` of the source:
+It does not have to be GitHub: write the whole address for Codeberg, GitLab or a Forgejo, Gitea or GitLab of your own, such as `https://codeberg.org/me/my-modules`. Without a repository, name the address of the description itself, `https://example.org/my-module.json`. The repository has to be public.
+
+Then sign each version and upload the two files it names to a release. On GitLab, give both a direct asset path with their names. Several modules can share one release. The tool lies in the folder `tools` of the source:
 
 ```
 java tools/Release.java my-module.jar --notes "What is new"
