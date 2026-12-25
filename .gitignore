@@ -1,0 +1,11 @@
+target/
+
+# IntelliJ: only what everybody needs
+/.idea/*
+!/.idea/misc.xml
+!/.idea/vcs.xml
+*.iml
+
+# Never publish a key
+*.p12
+*.jks

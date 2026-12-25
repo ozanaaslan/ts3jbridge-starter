@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.github.ozanaaslan</groupId>
+    <artifactId>ts3jbridge-sdk</artifactId>
+    <version>0.1.0-dev1</version>
+    <licenses>
+        <license>
+            <name>GNU General Public License, version 3 or later, with an additional permission for TeamSpeak</name>
+            <url>https://www.gnu.org/licenses/gpl-3.0.txt</url>
+        </license>
+    </licenses>
+</project>

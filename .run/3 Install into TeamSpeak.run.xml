@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="3 Install into TeamSpeak" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="TeamSpeak" />
+    <module name="starter" />
+    <option name="PROGRAM_PARAMETERS" value="install" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+      <option name="Maven.BeforeRunTask" enabled="true" file="$PROJECT_DIR$/pom.xml" goal="package" />
+    </method>
+  </configuration>
+</component>
