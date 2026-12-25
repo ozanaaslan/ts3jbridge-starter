@@ -5,7 +5,9 @@ This is a module for ts3jbridge, a plugin for the TeamSpeak 3 client.
 - `mvn package` builds `target/<artifactId>.jar`, which people drop onto the Module Manager in TeamSpeak.
 - The main class is named in `src/main/resources/module.json`. Keep both the same after renaming.
 - Compile for Java 21. `ts3jbridge-sdk` stays `provided`; other libraries have to go into the jar.
-- Do not guess names of methods, look into the SDK: `com.github.ozanaaslan.ts3jbridge.api`. Its sources are the `-sources.jar` below `sdk/`.
+- Do not guess names of methods. Read `docs/guide.md` first (how things are done, with examples), then search `docs/api.md` for the
+  exact names; `docs/sdk.md` has TeamSpeak's own functions and raw events. Do not read `docs/guide.html`, it is large and says the same.
+  The SDK is already set up: skip what the guide says about installing it.
 - `tools/` holds helpers for the run configurations. They are not in the jar.
 - Event handlers must return quickly. Sound effects run on audio threads: no locks, files, logging or new objects there.
 - Swing only on its event thread. Close threads, processes and sockets of your own in `onDisable()`.

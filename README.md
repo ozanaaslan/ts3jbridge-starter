@@ -31,7 +31,16 @@ Then write `!roll 20` in a chat, or poke yourself. Without IntelliJ: `mvn packag
 4. In the run configuration **5 Signed release**, change `target/starter.jar` to your artifactId. If 2 to 5 miss their module
    afterwards, choose the new name there.
 
-The guide with everything a module can do is `ts3jbridge/docs/index.html` in the plugin folder of TeamSpeak.
+## Look things up
+
+| | |
+|---|---|
+| [docs/guide.html](docs/guide.html) | The guide with a learning game, recipes, an FAQ and a searchable reference. Open it in a browser; GitHub only shows its source |
+| [docs/guide.md](docs/guide.md) | The same guide as text, also readable on GitHub |
+| [docs/api.md](docs/api.md) | Every class and method that modules usually need |
+| [docs/sdk.md](docs/sdk.md) | TeamSpeak's own functions and raw events, for the rest |
+
+**With a coding agent:** open this folder in it and say what the module should do. [AGENTS.md](AGENTS.md) tells it the rules and where to look.
 
 ## Publish it, with updates
 
