@@ -159,7 +159,7 @@ Authors can sign a jar. The Module Manager remembers the key, warns when a signe
 
 ## Updates
 
-**Check for updates** in the Module Manager asks the authors of your modules, not a central place. Nothing is asked without that click, and nothing is installed before you say yes. An update has to be signed with the key of the installed version, so it does not matter who runs the server it comes from. A friend can also just send you the file: the same check runs when you drop it onto the Module Manager.
+**Check for updates** in the Module Manager asks the authors of your modules, not a central place, and whether there is a new ts3jbridge on GitHub. Nothing is asked without that click, and nothing is installed before you say yes. An update has to be signed with the key of the installed version, so it does not matter who runs the server it comes from. A friend can also just send you the file: the same check runs when you drop it onto the Module Manager.
 
 For your own module, name its repository in `module.json`. Every module has its own entry, and `name/repository` means GitHub:
 
